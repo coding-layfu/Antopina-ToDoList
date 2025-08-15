@@ -14,7 +14,7 @@ public class Main {
             System.out.println("5. Exit");
             System.out.print("Enter choice: ");
             choice = scanner.nextInt();
-            scanner.nextLine(); // clear the newline
+            scanner.nextLine(); 
 
             switch (choice) {
                 case 1:
@@ -50,4 +50,5 @@ public class Main {
 
         scanner.close();
     }
+
 }
